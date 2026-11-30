@@ -1,20 +1,21 @@
 class Solution {
-    public void solve(int[]nums,int index,List<Integer>current,List<List<Integer>>ans){
-        if(index==nums.length){
-            ans.add(new ArrayList<>(current));
+    public void solve(int index,int n,List<Integer>vec,List<List<Integer>>ans,int[]nums){
+        if(index==n){
+            ans.add(new ArrayList<>(vec));
             return;
         }
-        solve(nums,index+1,current,ans);
-        current.add(nums[index]);
-        // take
-        solve(nums,index+1,current,ans);
-        // backtracking
-        current.remove(current.size()-1);
-        // not take
+        solve(index+1,n,vec,ans,nums);
+        vec.add(nums[index]);
+        solve(index+1,n,vec,ans,nums);
+        vec.remove(vec.size()-1);
+        
+
+
     }
     public List<List<Integer>> subsets(int[] nums) {
         List<List<Integer>>ans=new ArrayList<>();
-        solve(nums,0,new ArrayList(),ans);
+        int n=nums.length;
+        solve(0,n,new ArrayList<>(),ans,nums);
         return ans;
     }
 }
