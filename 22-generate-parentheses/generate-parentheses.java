@@ -4,7 +4,7 @@ class Solution {
             ans.add(op);
             return;
         }
-        if(open!=0) {
+        if(open>0) {
             solve(open-1,close,op+"(",ans);
         }
         if(close>open){
