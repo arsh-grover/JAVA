@@ -4,18 +4,16 @@ class Solution {
             ans.add(op);
             return;
         }
-        if(open!=0){
-            solve(open-1,close,op+'(',ans);
+        if(open!=0) {
+            solve(open-1,close,op+"(",ans);
         }
         if(close>open){
-            solve(open,close-1,op+')',ans);
-
+            solve(open,close-1,op+")",ans);
         }
     }
     public List<String> generateParenthesis(int n) {
+        int open=n,close=n;
         List<String>ans=new ArrayList<>();
-        int open=n;
-        int close=n;
         solve(open,close,"",ans);
         return ans;
     }
