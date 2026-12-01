@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/arsh-grover/JAVA/tree/master/0011-container-with-most-water) |
+| [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/arsh-grover/JAVA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [2073-time-needed-to-buy-tickets](https://github.com/arsh-grover/JAVA/tree/master/2073-time-needed-to-buy-tickets) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/arsh-grover/JAVA/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/arsh-grover/JAVA/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/arsh-grover/JAVA/tree/master/0131-palindrome-partitioning) |
 ## Dynamic Programming
 |  |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/arsh-grover/JAVA/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/arsh-grover/JAVA/tree/master/0131-palindrome-partitioning) |
 ## Bracket Sequences
 |  |
@@ -60,4 +63,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/arsh-grover/JAVA/tree/master/0011-container-with-most-water) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
+## Matrix
+|  |
+| ------- |
+| [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
