@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/arsh-grover/JAVA/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/arsh-grover/JAVA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0931-minimum-falling-path-sum](https://github.com/arsh-grover/JAVA/tree/master/0931-minimum-falling-path-sum) |
 | [2073-time-needed-to-buy-tickets](https://github.com/arsh-grover/JAVA/tree/master/2073-time-needed-to-buy-tickets) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/arsh-grover/JAVA/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Math
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/arsh-grover/JAVA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/arsh-grover/JAVA/tree/master/0063-unique-paths-ii) |
 | [0131-palindrome-partitioning](https://github.com/arsh-grover/JAVA/tree/master/0131-palindrome-partitioning) |
+| [0931-minimum-falling-path-sum](https://github.com/arsh-grover/JAVA/tree/master/0931-minimum-falling-path-sum) |
 ## Backtracking
 |  |
 | ------- |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/arsh-grover/JAVA/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
+| [0931-minimum-falling-path-sum](https://github.com/arsh-grover/JAVA/tree/master/0931-minimum-falling-path-sum) |
 ## Algorithm X
 |  |
 | ------- |
