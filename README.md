@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/arsh-grover/JAVA/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/arsh-grover/JAVA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
 | [0931-minimum-falling-path-sum](https://github.com/arsh-grover/JAVA/tree/master/0931-minimum-falling-path-sum) |
 | [2073-time-needed-to-buy-tickets](https://github.com/arsh-grover/JAVA/tree/master/2073-time-needed-to-buy-tickets) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/arsh-grover/JAVA/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -75,12 +76,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
+| [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/arsh-grover/JAVA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/arsh-grover/JAVA/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
+| [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
 | [0931-minimum-falling-path-sum](https://github.com/arsh-grover/JAVA/tree/master/0931-minimum-falling-path-sum) |
 ## Algorithm X
 |  |
@@ -93,10 +96,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/arsh-grover/JAVA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
 | ------- |
+| [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/arsh-grover/JAVA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
