@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/arsh-grover/JAVA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
 | [0931-minimum-falling-path-sum](https://github.com/arsh-grover/JAVA/tree/master/0931-minimum-falling-path-sum) |
+| [0989-add-to-array-form-of-integer](https://github.com/arsh-grover/JAVA/tree/master/0989-add-to-array-form-of-integer) |
 | [0994-rotting-oranges](https://github.com/arsh-grover/JAVA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/arsh-grover/JAVA/tree/master/1020-number-of-enclaves) |
 | [2073-time-needed-to-buy-tickets](https://github.com/arsh-grover/JAVA/tree/master/2073-time-needed-to-buy-tickets) |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/arsh-grover/JAVA/tree/master/0062-unique-paths) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/arsh-grover/JAVA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0989-add-to-array-form-of-integer](https://github.com/arsh-grover/JAVA/tree/master/0989-add-to-array-form-of-integer) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/arsh-grover/JAVA/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Linked List
 |  |
