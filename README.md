@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/arsh-grover/JAVA/tree/master/0130-surrounded-regions) |
 | [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
+| [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/arsh-grover/JAVA/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/arsh-grover/JAVA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/arsh-grover/JAVA/tree/master/0130-surrounded-regions) |
 | [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
+| [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/arsh-grover/JAVA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/arsh-grover/JAVA/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/arsh-grover/JAVA/tree/master/1971-find-if-path-exists-in-graph) |
@@ -116,10 +118,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/arsh-grover/JAVA/tree/master/0130-surrounded-regions) |
 | [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
+| [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/arsh-grover/JAVA/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/arsh-grover/JAVA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
+| [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/arsh-grover/JAVA/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
