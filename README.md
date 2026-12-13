@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/arsh-grover/JAVA/tree/master/0130-surrounded-regions) |
+| [0207-course-schedule](https://github.com/arsh-grover/JAVA/tree/master/0207-course-schedule) |
 | [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/arsh-grover/JAVA/tree/master/0802-find-eventual-safe-states) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/arsh-grover/JAVA/tree/master/0130-surrounded-regions) |
+| [0207-course-schedule](https://github.com/arsh-grover/JAVA/tree/master/0207-course-schedule) |
 | [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/arsh-grover/JAVA/tree/master/0802-find-eventual-safe-states) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/arsh-grover/JAVA/tree/master/0207-course-schedule) |
 | [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/arsh-grover/JAVA/tree/master/0802-find-eventual-safe-states) |
 | [1971-find-if-path-exists-in-graph](https://github.com/arsh-grover/JAVA/tree/master/1971-find-if-path-exists-in-graph) |
@@ -140,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/arsh-grover/JAVA/tree/master/0207-course-schedule) |
 | [0802-find-eventual-safe-states](https://github.com/arsh-grover/JAVA/tree/master/0802-find-eventual-safe-states) |
 ## Kosaraju's Algorithm
 |  |
@@ -149,4 +153,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/arsh-grover/JAVA/tree/master/0802-find-eventual-safe-states) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/arsh-grover/JAVA/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
