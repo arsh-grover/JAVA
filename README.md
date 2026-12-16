@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/arsh-grover/JAVA/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/arsh-grover/JAVA/tree/master/0131-palindrome-partitioning) |
+| [0389-find-the-difference](https://github.com/arsh-grover/JAVA/tree/master/0389-find-the-difference) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -161,4 +162,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/arsh-grover/JAVA/tree/master/0207-course-schedule) |
+## Hash Table
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/arsh-grover/JAVA/tree/master/0389-find-the-difference) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/arsh-grover/JAVA/tree/master/0389-find-the-difference) |
+## Sorting
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/arsh-grover/JAVA/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
