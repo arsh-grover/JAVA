@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/arsh-grover/JAVA/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/arsh-grover/JAVA/tree/master/0079-word-search) |
+| [0127-word-ladder](https://github.com/arsh-grover/JAVA/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/arsh-grover/JAVA/tree/master/0131-palindrome-partitioning) |
 | [0389-find-the-difference](https://github.com/arsh-grover/JAVA/tree/master/0389-find-the-difference) |
 ## Dynamic Programming
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/arsh-grover/JAVA/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/arsh-grover/JAVA/tree/master/0130-surrounded-regions) |
 | [0207-course-schedule](https://github.com/arsh-grover/JAVA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/arsh-grover/JAVA/tree/master/0210-course-schedule-ii) |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/arsh-grover/JAVA/tree/master/0127-word-ladder) |
 | [0389-find-the-difference](https://github.com/arsh-grover/JAVA/tree/master/0389-find-the-difference) |
 ## Bit Manipulation
 |  |
@@ -174,4 +177,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/arsh-grover/JAVA/tree/master/0389-find-the-difference) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/arsh-grover/JAVA/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
