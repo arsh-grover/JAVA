@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/arsh-grover/JAVA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/arsh-grover/JAVA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/arsh-grover/JAVA/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/arsh-grover/JAVA/tree/master/1631-path-with-minimum-effort) |
 | [2073-time-needed-to-buy-tickets](https://github.com/arsh-grover/JAVA/tree/master/2073-time-needed-to-buy-tickets) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/arsh-grover/JAVA/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Math
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/arsh-grover/JAVA/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/arsh-grover/JAVA/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/arsh-grover/JAVA/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/arsh-grover/JAVA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
 |  |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/arsh-grover/JAVA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/arsh-grover/JAVA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/arsh-grover/JAVA/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/arsh-grover/JAVA/tree/master/1631-path-with-minimum-effort) |
 ## Algorithm X
 |  |
 | ------- |
@@ -124,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/arsh-grover/JAVA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/arsh-grover/JAVA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/arsh-grover/JAVA/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/arsh-grover/JAVA/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/arsh-grover/JAVA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
@@ -132,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/arsh-grover/JAVA/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/arsh-grover/JAVA/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/arsh-grover/JAVA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
@@ -184,4 +189,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/arsh-grover/JAVA/tree/master/0127-word-ladder) |
+## Binary Search
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/arsh-grover/JAVA/tree/master/1631-path-with-minimum-effort) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/arsh-grover/JAVA/tree/master/1631-path-with-minimum-effort) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/arsh-grover/JAVA/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
