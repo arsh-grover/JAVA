@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/arsh-grover/JAVA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/arsh-grover/JAVA/tree/master/0063-unique-paths-ii) |
 | [0131-palindrome-partitioning](https://github.com/arsh-grover/JAVA/tree/master/0131-palindrome-partitioning) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/arsh-grover/JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/arsh-grover/JAVA/tree/master/0931-minimum-falling-path-sum) |
 ## Backtracking
 |  |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/arsh-grover/JAVA/tree/master/0210-course-schedule-ii) |
 | [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/arsh-grover/JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/arsh-grover/JAVA/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/arsh-grover/JAVA/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/arsh-grover/JAVA/tree/master/1631-path-with-minimum-effort) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/arsh-grover/JAVA/tree/master/0210-course-schedule-ii) |
 | [0695-max-area-of-island](https://github.com/arsh-grover/JAVA/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/arsh-grover/JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/arsh-grover/JAVA/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/arsh-grover/JAVA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/arsh-grover/JAVA/tree/master/1020-number-of-enclaves) |
@@ -144,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/arsh-grover/JAVA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/arsh-grover/JAVA/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/arsh-grover/JAVA/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/arsh-grover/JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/arsh-grover/JAVA/tree/master/0802-find-eventual-safe-states) |
 | [1971-find-if-path-exists-in-graph](https://github.com/arsh-grover/JAVA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Coloring
@@ -196,9 +200,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/arsh-grover/JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/arsh-grover/JAVA/tree/master/1631-path-with-minimum-effort) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/arsh-grover/JAVA/tree/master/1631-path-with-minimum-effort) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/arsh-grover/JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
