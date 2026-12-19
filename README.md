@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/arsh-grover/JAVA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/arsh-grover/JAVA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/arsh-grover/JAVA/tree/master/1631-path-with-minimum-effort) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/arsh-grover/JAVA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/arsh-grover/JAVA/tree/master/2073-time-needed-to-buy-tickets) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/arsh-grover/JAVA/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Math
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/arsh-grover/JAVA/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/arsh-grover/JAVA/tree/master/0131-palindrome-partitioning) |
 | [0389-find-the-difference](https://github.com/arsh-grover/JAVA/tree/master/0389-find-the-difference) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/arsh-grover/JAVA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/arsh-grover/JAVA/tree/master/0011-container-with-most-water) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/arsh-grover/JAVA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Greedy
 |  |
 | ------- |
