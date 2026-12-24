@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/arsh-grover/JAVA/tree/master/0062-unique-paths) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/arsh-grover/JAVA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0319-bulb-switcher](https://github.com/arsh-grover/JAVA/tree/master/0319-bulb-switcher) |
 | [0989-add-to-array-form-of-integer](https://github.com/arsh-grover/JAVA/tree/master/0989-add-to-array-form-of-integer) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/arsh-grover/JAVA/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Linked List
@@ -218,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/arsh-grover/JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/arsh-grover/JAVA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/arsh-grover/JAVA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
