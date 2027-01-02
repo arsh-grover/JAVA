@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/arsh-grover/JAVA/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/arsh-grover/JAVA/tree/master/0131-palindrome-partitioning) |
 | [0389-find-the-difference](https://github.com/arsh-grover/JAVA/tree/master/0389-find-the-difference) |
+| [1796-second-largest-digit-in-a-string](https://github.com/arsh-grover/JAVA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/arsh-grover/JAVA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Dynamic Programming
 |  |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0127-word-ladder](https://github.com/arsh-grover/JAVA/tree/master/0127-word-ladder) |
 | [0389-find-the-difference](https://github.com/arsh-grover/JAVA/tree/master/0389-find-the-difference) |
+| [1796-second-largest-digit-in-a-string](https://github.com/arsh-grover/JAVA/tree/master/1796-second-largest-digit-in-a-string) |
 ## Bit Manipulation
 |  |
 | ------- |
